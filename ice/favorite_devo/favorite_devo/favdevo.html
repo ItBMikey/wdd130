@@ -1,57 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>My Favorite Devotionals</title>
-  <link rel="stylesheet" href="styles/styles.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Devotionals</title>
+    <link rel="stylesheet" href="styles/styles.css">
 </head>
 
 <body>
-  <div class=" templete">
-    <table class="darkTable">
-<thead>
-<tr>
-<th>head1</th>
-<th>head2</th>
-<th>head3</th>
-<th>head4</th>
-</tr>
-</thead>
-<tfoot>
-<tr>
-<td>foot1</td>
-<td>foot2</td>
-<td>foot3</td>
-<td>foot4</td>
-</tr>
-</tfoot>
-<tbody>
-<tr>
-<td>cell1_1</td><td>cell2_1</td><td>cell3_1</td><td>cell4_1</td></tr>
-<tr>
-<td>cell1_2</td><td>cell2_2</td><td>cell3_2</td><td>cell4_2</td></tr>
-<tr>
-<td>cell1_3</td><td>cell2_3</td><td>cell3_3</td><td>cell4_3</td></tr>
-</tbody>
-</tr>
-</table>
-  </div>
+    <div class="container">
 
-  </div>
-  <div class="container">
-    
-    <header class="header">
-      <div class="header-image">
-        <h1>My Favorite<br>Devotionals</h1>
-      </div>
-    </header>
-    <main>
-      <div class="content-box">
-        <!-- Add your devotional content here -->
-         Add your table and your form here.
-      </div>
-    </main>
-  </div>
+        <header class="header">
+            <div class="header-image">
+                <h1>My Favorite<br>Devotionals</h1>
+                <p>Messages that inspire, strengthen, and bring us closer to Christ.</p>
+            </div>
+        </header>
+
+        <main>
+            <section class="intro">
+                <h2>Welcome to My Favorite Devotionals</h2>
+                <p>
+                    This is a collection of meaningful devotionals, inspiring messages,
+                    and important lessons that can help strengthen faith and provide
+                    guidance in everyday life.
+                </p>
+            </section>
+
+            <section class="table-section">
+                <h2>Favorite Devotionals</h2>
+                <p class="section-description">
+                    Here are some of my favorite devotional messages and the lessons
+                    I learned from them.
+                </p>
+
+                <div class="table-wrapper">
+                    <table class="darkTable">
+                        <thead>
+                            <tr>
+                                <th>Devotional Title</th>
+                                <th>Speaker</th>
+                                <th>Main Message</th>
+                                <th>Favorite Lesson</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Example Devotional 1</td>
+                                <td>Speaker Name</td>
+                                <td>Faith and Trust</td>
+                                <td>Trusting God through difficult situations.</td>
+                            </tr>
+
+                            <tr>
+                                <td>Example Devotional 2</td>
+                                <td>Speaker Name</td>
+                                <td>Love and Service</td>
+                                <td>Finding ways to serve others every day.</td>
+                            </tr>
+
+                            <tr>
+                                <td>Example Devotional 3</td>
+                                <td>Speaker Name</td>
+                                <td>Personal Growth</td>
+                                <td>Continuing to improve and strengthen faith.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <h2>Add Your Favorite Devotional</h2>
+                <p class="section-description">
+                    Share a devotional that has made a difference in your life.
+                </p>
+
+                <form class="devotional-form" action="#" method="post">
+
+                    <label for="title">Devotional Title</label>
+                    <input type="text" id="title" name="title"
+                           placeholder="Enter the devotional title" required>
+
+                    <label for="speaker">Speaker</label>
+                    <input type="text" id="speaker" name="speaker"
+                           placeholder="Enter the speaker's name" required>
+
+                    <label for="date">Date Watched</label>
+                    <input type="date" id="date" name="date">
+
+                    <label for="message">Main Message</label>
+                    <input type="text" id="message" name="message"
+                           placeholder="What was the main topic?" required>
+
+                    <label for="lesson">Favorite Lesson</label>
+                    <textarea id="lesson" name="lesson" rows="4"
+                              placeholder="What did you learn from this devotional?"
+                              required></textarea>
+
+                    <button type="submit">Submit Devotional</button>
+
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>My Favorite Devotionals &copy; 2026</p>
+            <p>Growing in faith, one message at a time.</p>
+        </footer>
+
+    </div>
 </body>
 </html>
